@@ -1,0 +1,75 @@
+header.flex{
+    
+  justify-content: space-between ;  
+  padding-inline: 10%;
+  padding-top: 1.2rem;
+
+
+   & .link .fa-solid{
+
+margin-right: 0.3rem;
+
+   }
+
+  & .sign-in{
+  margin-inline: 1rem;
+  } 
+ & .sign-in,
+  & .register{
+border-radius: 55px;
+
+padding: 0.44rem 1rem;
+
+border: 1px solid var(--bodyfont);
+font-size: 0.8rem;
+font-weight: 500;
+
+
+ }
+ & .sign-in:hover,
+  & .register:hover,
+   & .sign-in:hover.fa-solid,
+  & .register:hover.fa-solid{
+    background-color: var(--bodyfont);
+    color: var(--blue);
+  }
+  & .cart{
+    background-color: var(--bodyfont);
+    color: var(--blue);
+    padding:0.44rem 1.1rem 0.44rem 0.6rem ;
+    font-size: 0.8rem;
+    border-radius: 50px;
+
+
+  }
+  & .cart .fa-solid{
+    color: var(--blue);
+  }
+& .product-number{
+    right: 0;
+    top: -5px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    position: absolute;
+    background-color: rgb(197, 67, 67);
+    height: 20p;
+    width: 20px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 80%;
+
+
+}
+/*  disen logo*/
+}
+  
+
+
+@media (width < 600px) {
+    
+    .logo{
+display: none;
+    }
+}

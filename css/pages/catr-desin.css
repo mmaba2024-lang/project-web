@@ -1,0 +1,111 @@
+ /*========================
+ تصميم خاص بصفحه 
+ ====================*/
+
+ header.flex {
+     background-color: var(--footer--bg);
+     padding-block: 0.6rem;
+     color: var(--whit);
+
+     & .fa-solid {
+         color: var(--whit);
+
+     }
+
+     & .logo .fa-solid {
+         font-size: 1.5rem;
+     }
+
+     & .sign-in:hover,
+     & .register:hover {
+         border: 1px solid rgb(152, 154, 189);
+         padding: 0.5rem 1.1rem;
+     }
+
+     & .cart:hover {
+         border: 1px solid rgb(152, 154, 189);
+         padding: 0.5rem 1.1rem;
+     }
+
+     & .logo:hover {
+         scale: 0.95;
+     }
+ }
+
+ section.cart article.flex {
+     background-color: var(--whit);
+     border-top: 2px solid var(--blue--button);
+     margin-top: 1.8rem;
+     justify-content: space-between;
+     max-width: 450px;
+     margin-inline: auto;
+     border-radius: 4px;
+     font-weight: 500px;
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1), 0 6px 6px rgba(0, 0, 0, 0.05);
+
+     & .fa-trash-can{
+        color: red;
+        margin-left: 1rem;
+     }
+     & button.decrease{
+        color: var(--blue--button);
+        font-size: 1.9rem;
+     }
+     & .quantity{
+       background-color: var(--blue--button);
+       color: var(--whit);
+       border-radius: 50%;
+       width: 21px;
+       height: 21px;
+       justify-content: center;
+       margin-inline: 0.4rem;
+     }
+       & button.increaes{
+        color: var(--blue--button);
+        font-size: 1.9rem;
+     }
+
+ }
+ button.clear{
+    background-color: red;
+    color: var(--whit);
+    margin-top: 1rem;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 0.8rem;
+
+ }
+
+ section.summary{
+    background-color: var(--whit);
+         box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1), 0 6px 6px rgba(0, 0, 0, 0.05);
+       width: 233px;
+       margin-inline: auto;
+       margin-top: 2.5rem;
+       border-radius: 4px;
+
+       & h1{
+        font-size: 1.2rem;
+        padding-block: 0.6rem;
+        border-bottom: 2px solid rgb(0, 0, 0.12);
+       }
+       & div.flex{
+        justify-content: space-between;
+        padding-inline: 0.5rem;
+        margin-block: 0.6rem;
+
+       }
+       & button.checkout{
+        width: 100%;
+        background-color: var(--blue--button);
+        color: var(--whit);
+        font-size: 0.9rem;
+        font-weight: 500;
+        padding-block: 0.6rem;
+       }
+     & a{
+        color: red;
+        font-size: 0.8rem;
+        padding-block: 0.5rem;
+     }  
+ }

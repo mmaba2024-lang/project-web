@@ -1,0 +1,79 @@
+header.flex {
+    background-color: var(--footer--bg);
+    padding-block: 0.6rem;
+    color: var(--whit);
+
+    & .fa-solid {
+        color: var(--whit);
+
+    }
+
+    & .logo .fa-solid {
+        font-size: 1.5rem;
+    }
+
+    & .sign-in:hover,
+    & .register:hover {
+        border: 1px solid rgb(152, 154, 189);
+        padding: 0.5rem 1.1rem;
+    }
+
+    & .cart:hover {
+        border: 1px solid rgb(152, 154, 189);
+        padding: 0.5rem 1.1rem;
+    }
+
+    & .logo:hover {
+        scale: 0.95;
+    }
+}
+
+main.flex {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1), 0 6px 6px rgba(0, 0, 0, 0.05);
+border-radius: 0.4rem;
+    max-width: 800px;
+    background-color: var(--whit);
+
+    & img {
+        width: 40%;
+        border-radius: 0.4rem;
+
+
+    }
+
+    & .price {
+        font-size: 1.22rem;
+        color: red;
+        font-weight: bold;
+    }
+
+    & .product-details {
+        margin-inline: 1.1rem;
+    }
+
+    & .description {
+        margin-block: 1.2rem;
+        line-height: 1.44rem;
+    }
+
+    & .add-to-cart {
+        background-color: var(--blue--button);
+        color: var(--whit);
+        border-radius: 4px;
+        padding: 6px 8px;
+        font-size: 0.9rem;
+        gap: 0.33rem;
+    }
+}
+
+@media (width<800px) {
+    main.flex{
+        flex-wrap: nowrap ;
+        & img{
+            margin-inline: auto;
+            width: 250px;
+        }
+
+    }
+    
+}
